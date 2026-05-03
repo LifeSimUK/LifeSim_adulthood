@@ -132,7 +132,6 @@ source("scenarios/no_policy/version_12Sep25/Person.R")
 ####################################################################################################################
 ####################################################################################################################
 #LOAD THE TARGET DATASETS
-load("target_data/initialdata.RData")
 load("target_data/mortality_data.RData")
 load("target_data/targetdata_sexsepage.RData")
 load("target_data/targetdata_sexage.RData")
